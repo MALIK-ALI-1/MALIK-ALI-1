@@ -1,8 +1,9 @@
-![banner](https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,14,20&height=200&section=header&text=Ali%20Raza&fontSize=60&fontColor=fff&animation=fadeIn&fontAlignY=42&desc=Software%20Engineer%20%7C%20Full-Stack%20Dev&descAlignY=62&descAlign=50)
+![banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19,20,24&height=200§ion=header&text=Ali%20Raza&fontSize=60&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20React%20%C2%B7%20Next.js%20%C2%B7%20Node.js&descAlignY=60&descAlign=50)
+
 ## 👨‍💻 About Me
 
-Passionate Software Engineer from **Lahore, Pakistan** who loves turning ideas into real web apps.
-I build with **React**, **Next.js** & **Node.js** — clean code, great UX, no shortcuts.
+Software Engineer from **Lahore, Pakistan** passionate about building fast, scalable web apps.
+I work with **React**, **Next.js** & **Node.js** — clean code, great UX, no shortcuts.
 
 ---
 
@@ -19,26 +20,32 @@ I build with **React**, **Next.js** & **Node.js** — clean code, great UX, no s
 
 ## 📊 GitHub Stats
 
-![Ali's GitHub Stats](https://github-readme-stats.vercel.app/api?username=MALIK-ALI-1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0f13)
+![Ali's GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=MALIK-ALI-1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0f13)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MALIK-ALI-1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0f13)
+![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=MALIK-ALI-1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0f13)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=MALIK-ALI-1&theme=tokyonight&hide_border=true&background=0f0f13)
 
 ---
 
+## 🌱 Contribution Graph
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=MALIK-ALI-1&theme=react-dark&hide_border=true&bg_color=0f0f13&color=6e40c9&line=1e7de8&point=3fb950&area=true&area_color=6e40c9)
+
+---
+
 ## 🟢 Currently
 
-- 🚀 Open to collabs & interesting projects
-- 📚 Deepening full-stack skills
-- 🔨 Building in public
+- 🚀 Open to exciting opportunities
+- ⚡ Building scalable full-stack apps
+- 📚 Always shipping, always learning
 
 ---
 
 ## 🔗 Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-0f0f13?style=for-the-badge&logo=github)](https://github.com/MALIK-ALI-1)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f0f13?style=for-the-badge&logo=linkedin&logoColor=79c0ff)](https://www.linkedin.com/in/i-ali-raza)
-[![Email](https://img.shields.io/badge/Email-0f0f13?style=for-the-badge&logo=gmail&logoColor=f778ba)](mailto:malik537ar@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f0f13?style=for-the-badge&logo=linkedin&logoColor=79c0ff)](https://linkedin.com/in/i-ali-raza)
+[![Email](https://img.shields.io/badge/malik537ar%40gmail.com-0f0f13?style=for-the-badge&logo=gmail&logoColor=f778ba)](mailto:malik537ar@gmail.com)
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,14,20&height=120&section=footer)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19,20,24&height=100§ion=footer)
